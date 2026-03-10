@@ -1,0 +1,8 @@
+gradio
+langchain
+langchain-openai
+langchain-community
+crawl4ai
+pandas
+openpyxl
+python-dotenv
